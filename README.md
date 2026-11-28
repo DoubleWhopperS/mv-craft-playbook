@@ -28,12 +28,12 @@
 |---|---|---|
 | 定创意方向 | [mv-treatment](skills/mv-treatment/SKILL.md) | 一页导演方案，说明角色、歌曲与画面的关系，以及剧情、表演或歌词动效如何展开。 |
 | 写歌与制作歌曲 | [mv-song-production](skills/mv-song-production/SKILL.md) | 从角色视角写出的歌词、旋律与编曲方向，经过试听的歌曲版本，以及选用它的理由。需要口型的唱段尽量保留干声或分轨。 |
-| 听歌与标时间 | [mv-songmap](skills/mv-songmap/SKILL.md) | 基于选定音轨的段落、歌词和声音变化时间表，并单列剪辑建议，例如副歌前适合留多久的静止。 |
+| 听歌与标时间 | [mv-songmap](skills/mv-songmap/SKILL.md) | 基于选定音轨的段落、歌词和声音变化时间表，并单列剪辑建议，例如副歌前适合留多久的静止。另附段落表，逐段写观众要看见什么、拍法、目标镜长和必须一镜接住的窗口。 |
 | 设计分镜 | [mv-shot-design](skills/mv-shot-design/SKILL.md) | 带编号和起止时间的镜头表，写清观众看到谁、发生了什么、为什么在这里切。需要检验节奏时先出动态分镜。 |
 | 制作镜头 | [mv-shot-production](skills/mv-shot-production/SKILL.md) | 按场景与造型组织生成，核对参考图用途、动作衔接和口型，将选中的素材及可用区间关联到镜头编号。 |
 | 剪辑与交付 | [mv-craft-playbook 的成片验收](skills/mv-craft-playbook/references/finishing.md) | 按选定录音剪出样片，看片确定返修范围，最后导出并核对时长、分辨率、音轨、字幕和画面连续性。 |
 
-粗剪之后还能继续做音乐驱动的后期。比如让站牌随第二次副歌逐站点亮，在歌手换气时熄灭；也可以把整句留给一个安静的近景。总控会用同一段母带比较原剪和处理版。[音乐驱动的剪辑与后期](skills/mv-craft-playbook/references/music-driven-post.md)
+效果、歌词排版、调色和转场的规则，在生成前定成一页[后期设计](skills/mv-craft-playbook/references/post-design.md)，分镜据此为字和遮罩留位，每段的效果按强度控制在预算内。粗剪之后还能继续做音乐驱动的后期。比如让站牌随第二次副歌逐站点亮，在歌手换气时熄灭；也可以把整句留给一个安静的近景。总控会用同一段母带比较原剪和处理版。[音乐驱动的剪辑与后期](skills/mv-craft-playbook/references/music-driven-post.md)
 
 ## 让多个 Skill 接着做同一个项目
 
