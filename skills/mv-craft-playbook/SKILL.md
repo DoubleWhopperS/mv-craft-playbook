@@ -1,5 +1,5 @@
 ---
-name: mv-director
+name: mv-craft-playbook
 description: 从人物、歌曲或已有素材开始制作整支 MV，接续已有 MV 项目，或完成从粗剪到可播放成片的交付。用于需要跨环节推进、恢复进度和管理返修的任务。
 ---
 
